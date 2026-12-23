@@ -1,0 +1,182 @@
+[coverage_check] 0 cells cached, 400 tasks to run
+  [coverage_check] cell easy_full done (200 s); n_converged = 200/200
+  [coverage_check] cell easy_ff_only_sync_exc8 done (264 s); n_converged = 200/200
+== checks finished in 269 s
+total 270 s
+== fim finished in 1 s
+total 1 s
+[nodes] 0 cells cached, 1000 tasks to run
+  [nodes] cell ff_only done (47 s); n_converged = 98/100
+  [nodes] cell ff_nf1 done (104 s); n_converged = 100/100
+  [nodes] cell ff_nf2_hi done (185 s); n_converged = 100/100
+  [nodes] cell ff_nf2_lo done (260 s); n_converged = 100/100
+  [nodes] cell full done (386 s); n_converged = 100/100
+  [nodes] cell nf_all done (497 s); n_converged = 100/100
+  [nodes] cell nf2 done (550 s); n_converged = 100/100
+  [nodes] cell grid_ff1 done (667 s); n_converged = 91/100
+  [nodes] cell grid_ff4 done (1051 s); n_converged = 100/100
+  [nodes] cell grid_ff1_nfall done (1430 s); n_converged = 99/100
+== nodes finished in 1431 s
+total 1431 s
+[excitation] 0 cells cached, 1800 tasks to run
+  [excitation] cell full__sync_exc0 done (263 s); n_converged = 100/100
+  [excitation] cell full__sync_exc1 done (471 s); n_converged = 100/100
+  [excitation] cell full__sync_exc2 done (645 s); n_converged = 100/100
+  [excitation] cell full__sync_exc4 done (815 s); n_converged = 100/100
+  [excitation] cell full__sync_exc8 done (986 s); n_converged = 100/100
+  [excitation] cell full__sync_exc16 done (1310 s); n_converged = 100/100
+  [excitation] cell full__realistic_exc0 done (1499 s); n_converged = 100/100
+  [excitation] cell full__realistic_exc4 done (1682 s); n_converged = 100/100
+  [excitation] cell full__staggered_exc0 done (1912 s); n_converged = 100/100
+  [excitation] cell ff_only__sync_exc0 done (1983 s); n_converged = 93/100
+  [excitation] cell ff_only__sync_exc1 done (2066 s); n_converged = 96/100
+  [excitation] cell ff_only__sync_exc2 done (2132 s); n_converged = 97/100
+  [excitation] cell ff_only__sync_exc4 done (2214 s); n_converged = 98/100
+  [excitation] cell ff_only__sync_exc8 done (2299 s); n_converged = 98/100
+  [excitation] cell ff_only__sync_exc16 done (2522 s); n_converged = 95/100
+  [excitation] cell ff_only__realistic_exc0 done (2591 s); n_converged = 96/100
+  [excitation] cell ff_only__realistic_exc4 done (2657 s); n_converged = 98/100
+  [excitation] cell ff_only__staggered_exc0 done (2737 s); n_converged = 91/100
+== excitation finished in 2738 s
+total 2739 s
+[tracer] 0 cells cached, 1000 tasks to run
+  [tracer] cell full__tr0 done (288 s); n_converged = 100/100
+  [tracer] cell full__tr0.1 done (464 s); n_converged = 100/100
+  [tracer] cell full__tr0.2 done (623 s); n_converged = 100/100
+  [tracer] cell full__tr0.3 done (807 s); n_converged = 100/100
+  [tracer] cell full__tr0.4 done (1014 s); n_converged = 99/100
+  [tracer] cell ff_only__tr0 done (1055 s); n_converged = 100/100
+  [tracer] cell ff_only__tr0.1 done (1120 s); n_converged = 99/100
+  [tracer] cell ff_only__tr0.2 done (1179 s); n_converged = 97/100
+  [tracer] cell ff_only__tr0.3 done (1231 s); n_converged = 97/100
+  [tracer] cell ff_only__tr0.4 done (1294 s); n_converged = 93/100
+== tracer finished in 1294 s
+total 1295 s
+[duration] 0 cells cached, 1000 tasks to run
+  [duration] cell full__w1 done (134 s); n_converged = 100/100
+  [duration] cell full__w2 done (241 s); n_converged = 100/100
+  [duration] cell full__w4 done (434 s); n_converged = 100/100
+  [duration] cell full__w8 done (822 s); n_converged = 100/100
+  [duration] cell ff_only__w1 done (1208 s); n_converged = 91/100
+  [duration] cell full__w12 done (1218 s); n_converged = 100/100
+  [duration] cell ff_only__w2 done (1232 s); n_converged = 97/100
+  [duration] cell ff_only__w4 done (1276 s); n_converged = 98/100
+  [duration] cell ff_only__w8 done (1360 s); n_converged = 96/100
+  [duration] cell ff_only__w12 done (1476 s); n_converged = 99/100
+== duration finished in 1476 s
+total 1477 s
+[machines] 0 cells cached, 1000 tasks to run
+  [machines] cell full__M2 done (69 s); n_converged = 100/100
+  [machines] cell full__M3 done (161 s); n_converged = 100/100
+  [machines] cell full__M4 done (288 s); n_converged = 100/100
+  [machines] cell full__M6 done (498 s); n_converged = 100/100
+[machines] 4 cells cached, 600 tasks to run
+  [machines] cell full__M8 done (275 s); n_converged = 100/100
+  [machines] cell ff_only__M2 done (288 s); n_converged = 97/100
+  [machines] cell ff_only__M3 done (320 s); n_converged = 97/100
+  [machines] cell ff_only__M4 done (357 s); n_converged = 98/100
+  [machines] cell ff_only__M6 done (416 s); n_converged = 100/100
+  [machines] cell ff_only__M8 done (505 s); n_converged = 100/100
+== machines finished in 505 s
+total 506 s
+[logging] 0 cells cached, 120 tasks to run
+  [logging] cell full__log1 done (41 s); n_converged = 30/30
+  [logging] cell full__log5 done (58 s); n_converged = 30/30
+  [logging] cell ff_only__log1 done (65 s); n_converged = 29/30
+  [logging] cell ff_only__log5 done (72 s); n_converged = 29/30
+== logging finished in 72 s
+total 73 s
+[sensor] 0 cells cached, 1020 tasks to run
+  [sensor] cell full__cv0.03 done (42 s); n_converged = 30/30
+  [sensor] cell full__cv0.07 done (74 s); n_converged = 30/30
+  [sensor] cell full__cv0.1 done (105 s); n_converged = 30/30
+  [sensor] cell full__cv0.15 done (136 s); n_converged = 30/30
+  [sensor] cell full__cv0.25 done (169 s); n_converged = 30/30
+  [sensor] cell ff_only__cv0.03 done (176 s); n_converged = 29/30
+  [sensor] cell ff_only__cv0.07 done (187 s); n_converged = 29/30
+  [sensor] cell ff_only__cv0.1 done (196 s); n_converged = 30/30
+  [sensor] cell ff_only__cv0.15 done (209 s); n_converged = 30/30
+  [sensor] cell ff_only__cv0.25 done (222 s); n_converged = 30/30
+  [sensor] cell full__gain0 done (253 s); n_converged = 30/30
+  [sensor] cell full__gain0.05 done (285 s); n_converged = 30/30
+  [sensor] cell full__gain0.15 done (314 s); n_converged = 30/30
+  [sensor] cell full__gain0.25 done (345 s); n_converged = 30/30
+  [sensor] cell ff_only__gain0 done (356 s); n_converged = 29/30
+  [sensor] cell ff_only__gain0.05 done (364 s); n_converged = 30/30
+  [sensor] cell ff_only__gain0.15 done (373 s); n_converged = 30/30
+  [sensor] cell ff_only__gain0.25 done (389 s); n_converged = 28/30
+  [sensor] cell full__slow0x done (420 s); n_converged = 30/30
+  [sensor] cell full__slow2x done (454 s); n_converged = 30/30
+  [sensor] cell ff_only__slow0x done (464 s); n_converged = 28/30
+  [sensor] cell ff_only__slow2x done (477 s); n_converged = 30/30
+  [sensor] cell full__aerosol0.2 done (509 s); n_converged = 30/30
+  [sensor] cell ff_only__aerosol0.2 done (517 s); n_converged = 29/30
+  [sensor] cell full__drift0_est0 done (553 s); n_converged = 30/30
+  [sensor] cell full__drift0_est1 done (585 s); n_converged = 30/30
+  [sensor] cell full__drift0.5_est0 done (616 s); n_converged = 30/30
+  [sensor] cell full__drift0.5_est1 done (648 s); n_converged = 30/30
+  [sensor] cell full__drift2_est0 done (680 s); n_converged = 30/30
+  [sensor] cell full__drift2_est1 done (714 s); n_converged = 30/30
+  [sensor] cell full__steps0.5 done (743 s); n_converged = 30/30
+  [sensor] cell ff_only__steps0.5 done (753 s); n_converged = 30/30
+  [sensor] cell full__noclip done (785 s); n_converged = 30/30
+  [sensor] cell ff_only__noclip done (792 s); n_converged = 29/30
+== sensor finished in 792 s
+total 793 s
+[beta] 0 cells cached, 480 tasks to run
+  [beta] cell full__beta0.5 done (66 s); n_converged = 28/30
+  [beta] cell full__beta1.5 done (113 s); n_converged = 30/30
+  [beta] cell full__beta3.5 done (140 s); n_converged = 30/30
+  [beta] cell full__beta8 done (182 s); n_converged = 30/30
+  [beta] cell full__beta19 done (223 s); n_converged = 30/30
+  [beta] cell ff_only__beta0.5 done (226 s); n_converged = 30/30
+  [beta] cell ff_only__beta1.5 done (237 s); n_converged = 30/30
+  [beta] cell ff_only__beta3.5 done (248 s); n_converged = 29/30
+  [beta] cell ff_only__beta8 done (261 s); n_converged = 30/30
+  [beta] cell ff_only__beta19 done (280 s); n_converged = 25/30
+  [beta] cell full__vnf0.25x done (316 s); n_converged = 30/30
+  [beta] cell full__vnf4x done (347 s); n_converged = 30/30
+  [beta] cell ff_only__vnf0.25x done (360 s); n_converged = 26/30
+  [beta] cell ff_only__vnf4x done (363 s); n_converged = 30/30
+  [beta] cell full__betacv0.3_common done (422 s); n_converged = 30/30
+  [beta] cell full__betacv0.3_permachine done (486 s); n_converged = 30/30
+== beta finished in 486 s
+total 486 s
+[species] 0 cells cached, 480 tasks to run
+  [species] cell full__co2_ndir_kknown done (33 s); n_converged = 30/30
+  [species] cell full__co2_ndir_kest done (104 s); n_converged = 24/30
+  [species] cell full__conservative_pmnoise_kknown done (114 s); n_converged = 30/30
+  [species] cell full__pm0.5_kknown done (133 s); n_converged = 30/30
+  [species] cell full__pm0.5_kest done (166 s); n_converged = 30/30
+  [species] cell full__pm0.1_kest done (231 s); n_converged = 25/30
+  [species] cell full__pm1.0_kest done (256 s); n_converged = 30/30
+  [species] cell full__pm0.5_kassumed0.25 done (276 s); n_converged = 30/30
+  [species] cell ff_only__co2_ndir_kknown done (284 s); n_converged = 30/30
+  [species] cell ff_only__co2_ndir_kest done (306 s); n_converged = 23/30
+  [species] cell ff_only__conservative_pmnoise_kknown done (309 s); n_converged = 30/30
+  [species] cell ff_only__pm0.5_kknown done (316 s); n_converged = 30/30
+  [species] cell ff_only__pm0.5_kest done (326 s); n_converged = 30/30
+  [species] cell ff_only__pm0.1_kest done (347 s); n_converged = 26/30
+  [species] cell ff_only__pm1.0_kest done (355 s); n_converged = 30/30
+  [species] cell ff_only__pm0.5_kassumed0.25 done (358 s); n_converged = 30/30
+== species finished in 358 s
+total 358 s
+[discrimination] 0 cells cached, 240 tasks to run
+  [discrimination] cell full__truth_power done (404 s); n_converged = n/a/30
+  [discrimination] cell full__truth_state done (658 s); n_converged = n/a/30
+  [discrimination] cell full__truth_count done (1022 s); n_converged = n/a/30
+  [discrimination] cell full__truth_mixed done (1320 s); n_converged = n/a/30
+  [discrimination] cell ff_only__truth_power done (1351 s); n_converged = n/a/30
+  [discrimination] cell ff_only__truth_state done (1425 s); n_converged = n/a/30
+  [discrimination] cell ff_only__truth_count done (1504 s); n_converged = n/a/30
+  [discrimination] cell ff_only__truth_mixed done (1565 s); n_converged = n/a/30
+== discrimination finished in 1565 s
+total 1565 s
+[profiles] 0 cells cached, 4 tasks to run
+  [profiles] cell ff_only__sync_exc8 done (30 s); n_converged = n/a/1
+  [profiles] cell ff_only__sync_exc0 done (31 s); n_converged = n/a/1
+  [profiles] cell ff_only__realistic done (31 s); n_converged = n/a/1
+  [profiles] cell full__realistic done (76 s); n_converged = n/a/1
+== profiles finished in 76 s
+total 77 s
+SWEEP_DONE

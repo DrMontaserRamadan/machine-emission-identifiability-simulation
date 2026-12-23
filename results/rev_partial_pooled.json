@@ -1,0 +1,42 @@
+{
+ "gain0.15|e|monitored": {
+  "mean_change": -0.1331,
+  "se": 0.0136,
+  "n_contrasts": 28
+ },
+ "gain0.15|e|unmonitored": {
+  "mean_change": 0.0576,
+  "se": 0.013,
+  "n_contrasts": 28
+ },
+ "gain0.15|i|monitored": {
+  "mean_change": -0.2762,
+  "se": 0.0171,
+  "n_contrasts": 28
+ },
+ "gain0.15|i|unmonitored": {
+  "mean_change": 0.156,
+  "se": 0.0277,
+  "n_contrasts": 28
+ },
+ "gain0|e|monitored": {
+  "mean_change": -0.2608,
+  "se": 0.014,
+  "n_contrasts": 28
+ },
+ "gain0|e|unmonitored": {
+  "mean_change": 0.0537,
+  "se": 0.0095,
+  "n_contrasts": 28
+ },
+ "gain0|i|monitored": {
+  "mean_change": -0.3645,
+  "se": 0.0182,
+  "n_contrasts": 28
+ },
+ "gain0|i|unmonitored": {
+  "mean_change": 0.0113,
+  "se": 0.0201,
+  "n_contrasts": 28
+ }
+}

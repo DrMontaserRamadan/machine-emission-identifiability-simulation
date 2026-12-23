@@ -1,0 +1,2237 @@
+{
+ "experiment": "discrimination",
+ "description": "Model discrimination: power-only, state-only, count-only and power+state models fitted to data from each truth generator; selection by BIC, AIC and held-out error (last 25 % of days, nuisance re-fitted).",
+ "n_rep_per_cell": 30,
+ "base_seed": 20261120,
+ "seed_rule": "SeedSequence([BASE_SEED, crc32(experiment), rep]); spawned into 6 streams: schedule, background, beta, sensor, tracer, aerosol",
+ "defaults": {
+  "V_total": 3000.0,
+  "n_ff": 1,
+  "beta_ff": 60.0,
+  "M": 4,
+  "beta": 3.5,
+  "V_nf_scale": 1.0,
+  "beta_cv": 0.0,
+  "k_loss_h": 0.5,
+  "lam_regimes_h": [
+   0.5,
+   1.5,
+   3.0,
+   4.0
+  ],
+  "p_extractor_on": 0.8,
+  "door_rate_per_h": 0.4,
+  "door_dur_min": [
+   5,
+   30
+  ],
+  "bg_mode": "rw",
+  "bg0": 12.0,
+  "bg_step_sd": 0.3,
+  "bg_min": 3.0,
+  "schedule": "realistic",
+  "n_exc_per_week": 0,
+  "exc_dur_min": 30,
+  "exc_sep_min": 60,
+  "stop_rate_per_h": 0.3333333333333333,
+  "stop_dur_mean_min": 12.0,
+  "job_mean_min": 20.0,
+  "p_idle_job": 0.2,
+  "ramp_min": 3,
+  "startup_min": 10,
+  "startup_amp": 1.0,
+  "weeks": 4,
+  "spinup_days": 2,
+  "network": "full",
+  "logging_min": 1,
+  "species": "PM",
+  "noise_cv": 0.1,
+  "noise_add": 1.0,
+  "noise_phi": 0.7,
+  "slow_gain_sd": 0.05,
+  "slow_add_sd": 1.0,
+  "slow_tau_min": 180.0,
+  "quant": 1.0,
+  "gain_sd": 0.15,
+  "aerosol_gain_sd": 0.0,
+  "offset_sd": 3.0,
+  "clip_zero": true,
+  "drift_sd_per_week": 0.25,
+  "step_rate_per_week": 0.0,
+  "step_sd": 3.0,
+  "tracer_err": 0.25,
+  "truth": "mixed",
+  "est_model": "power_state",
+  "est_k": true,
+  "k_known_value": null,
+  "est_beta": "common",
+  "est_drift": false,
+  "bg_knot_h": 12,
+  "beta_start_grid": [
+   2.0,
+   6.0,
+   20.0
+  ],
+  "beta_ff_start_grid": [
+   20.0,
+   60.0,
+   200.0
+  ],
+  "k_start": 0.3,
+  "holdout_frac": 0.25
+ },
+ "code_sha256": {
+  "config.py": "3fe3d01a49a0255a7d6a7a09ab3ea4b208482097dfc302ade39b5ff2642792d8",
+  "simulate.py": "ae34eb78f35fd210aa250be63c0a5230155bde8e68a192287737dd6e3dfc038a",
+  "estimate.py": "1ed509ef34f5472b2cc26c34889006d9f9d822936916edc84a5d74d8c164d574",
+  "experiments.py": "9b86f21fecb2be1f4820c76baf54d96dab933e0b0707de007a79e4781a74b885",
+  "run_all.py": "adbc5799134f48cbfa1e2f4b3dff30a648b0690a572816c1fbeae44a8a4604fa"
+ },
+ "env": {
+  "python": "3.13.1",
+  "numpy": "2.4.2",
+  "scipy": "1.17.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "n_processes": 12,
+  "numba": true
+ },
+ "runtime_s_this_invocation": 1564.8980286121368,
+ "cells": {
+  "full__truth_power": {
+   "overrides": {
+    "network": "full",
+    "truth": "power"
+   },
+   "cfg": {
+    "V_total": 3000.0,
+    "n_ff": 1,
+    "beta_ff": 60.0,
+    "M": 4,
+    "beta": 3.5,
+    "V_nf_scale": 1.0,
+    "beta_cv": 0.0,
+    "k_loss_h": 0.5,
+    "lam_regimes_h": [
+     0.5,
+     1.5,
+     3.0,
+     4.0
+    ],
+    "p_extractor_on": 0.8,
+    "door_rate_per_h": 0.4,
+    "door_dur_min": [
+     5,
+     30
+    ],
+    "bg_mode": "rw",
+    "bg0": 12.0,
+    "bg_step_sd": 0.3,
+    "bg_min": 3.0,
+    "schedule": "realistic",
+    "n_exc_per_week": 0,
+    "exc_dur_min": 30,
+    "exc_sep_min": 60,
+    "stop_rate_per_h": 0.3333333333333333,
+    "stop_dur_mean_min": 12.0,
+    "job_mean_min": 20.0,
+    "p_idle_job": 0.2,
+    "ramp_min": 3,
+    "startup_min": 10,
+    "startup_amp": 1.0,
+    "weeks": 4,
+    "spinup_days": 2,
+    "network": "full",
+    "logging_min": 1,
+    "species": "PM",
+    "noise_cv": 0.1,
+    "noise_add": 1.0,
+    "noise_phi": 0.7,
+    "slow_gain_sd": 0.05,
+    "slow_add_sd": 1.0,
+    "slow_tau_min": 180.0,
+    "quant": 1.0,
+    "gain_sd": 0.15,
+    "aerosol_gain_sd": 0.0,
+    "offset_sd": 3.0,
+    "clip_zero": true,
+    "drift_sd_per_week": 0.25,
+    "step_rate_per_week": 0.0,
+    "step_sd": 3.0,
+    "tracer_err": 0.25,
+    "truth": "power",
+    "est_model": "power_state",
+    "est_k": true,
+    "k_known_value": null,
+    "est_beta": "common",
+    "est_drift": false,
+    "bg_knot_h": 12,
+    "beta_start_grid": [
+     2.0,
+     6.0,
+     20.0
+    ],
+    "beta_ff_start_grid": [
+     20.0,
+     60.0,
+     200.0
+    ],
+    "k_start": 0.3,
+    "holdout_frac": 0.25
+   },
+   "n_rep": 30,
+   "seeds": [
+    [
+     20261120,
+     2104105212,
+     0
+    ],
+    [
+     20261120,
+     2104105212,
+     1
+    ],
+    [
+     20261120,
+     2104105212,
+     2
+    ],
+    [
+     20261120,
+     2104105212,
+     3
+    ],
+    [
+     20261120,
+     2104105212,
+     4
+    ],
+    [
+     20261120,
+     2104105212,
+     5
+    ],
+    [
+     20261120,
+     2104105212,
+     6
+    ],
+    [
+     20261120,
+     2104105212,
+     7
+    ],
+    [
+     20261120,
+     2104105212,
+     8
+    ],
+    [
+     20261120,
+     2104105212,
+     9
+    ],
+    [
+     20261120,
+     2104105212,
+     10
+    ],
+    [
+     20261120,
+     2104105212,
+     11
+    ],
+    [
+     20261120,
+     2104105212,
+     12
+    ],
+    [
+     20261120,
+     2104105212,
+     13
+    ],
+    [
+     20261120,
+     2104105212,
+     14
+    ],
+    [
+     20261120,
+     2104105212,
+     15
+    ],
+    [
+     20261120,
+     2104105212,
+     16
+    ],
+    [
+     20261120,
+     2104105212,
+     17
+    ],
+    [
+     20261120,
+     2104105212,
+     18
+    ],
+    [
+     20261120,
+     2104105212,
+     19
+    ],
+    [
+     20261120,
+     2104105212,
+     20
+    ],
+    [
+     20261120,
+     2104105212,
+     21
+    ],
+    [
+     20261120,
+     2104105212,
+     22
+    ],
+    [
+     20261120,
+     2104105212,
+     23
+    ],
+    [
+     20261120,
+     2104105212,
+     24
+    ],
+    [
+     20261120,
+     2104105212,
+     25
+    ],
+    [
+     20261120,
+     2104105212,
+     26
+    ],
+    [
+     20261120,
+     2104105212,
+     27
+    ],
+    [
+     20261120,
+     2104105212,
+     28
+    ],
+    [
+     20261120,
+     2104105212,
+     29
+    ]
+   ],
+   "n_reps": 30,
+   "correct_model": "power",
+   "sel_bic_counts": {
+    "power": 30,
+    "state": 0,
+    "count": 0,
+    "power_state": 0
+   },
+   "sel_bic_accuracy": 1.0,
+   "sel_aic_counts": {
+    "power": 11,
+    "state": 0,
+    "count": 0,
+    "power_state": 19
+   },
+   "sel_aic_accuracy": 0.36666666666666664,
+   "sel_holdout_counts": {
+    "power": 16,
+    "state": 0,
+    "count": 0,
+    "power_state": 14
+   },
+   "sel_holdout_accuracy": 0.5333333333333333,
+   "median_holdout_rmse_power": 11.196901670610458,
+   "median_dbic_power": 0.0,
+   "median_holdout_rmse_state": 43.06773687835824,
+   "median_dbic_state": 219790.26335688707,
+   "median_holdout_rmse_count": 48.14134002888974,
+   "median_dbic_count": 318847.0253793701,
+   "median_holdout_rmse_power_state": 11.194614880427078,
+   "median_dbic_power_state": 37.62312906695297,
+   "mean_fit_s": 128.84963896274567
+  },
+  "full__truth_state": {
+   "overrides": {
+    "network": "full",
+    "truth": "state"
+   },
+   "cfg": {
+    "V_total": 3000.0,
+    "n_ff": 1,
+    "beta_ff": 60.0,
+    "M": 4,
+    "beta": 3.5,
+    "V_nf_scale": 1.0,
+    "beta_cv": 0.0,
+    "k_loss_h": 0.5,
+    "lam_regimes_h": [
+     0.5,
+     1.5,
+     3.0,
+     4.0
+    ],
+    "p_extractor_on": 0.8,
+    "door_rate_per_h": 0.4,
+    "door_dur_min": [
+     5,
+     30
+    ],
+    "bg_mode": "rw",
+    "bg0": 12.0,
+    "bg_step_sd": 0.3,
+    "bg_min": 3.0,
+    "schedule": "realistic",
+    "n_exc_per_week": 0,
+    "exc_dur_min": 30,
+    "exc_sep_min": 60,
+    "stop_rate_per_h": 0.3333333333333333,
+    "stop_dur_mean_min": 12.0,
+    "job_mean_min": 20.0,
+    "p_idle_job": 0.2,
+    "ramp_min": 3,
+    "startup_min": 10,
+    "startup_amp": 1.0,
+    "weeks": 4,
+    "spinup_days": 2,
+    "network": "full",
+    "logging_min": 1,
+    "species": "PM",
+    "noise_cv": 0.1,
+    "noise_add": 1.0,
+    "noise_phi": 0.7,
+    "slow_gain_sd": 0.05,
+    "slow_add_sd": 1.0,
+    "slow_tau_min": 180.0,
+    "quant": 1.0,
+    "gain_sd": 0.15,
+    "aerosol_gain_sd": 0.0,
+    "offset_sd": 3.0,
+    "clip_zero": true,
+    "drift_sd_per_week": 0.25,
+    "step_rate_per_week": 0.0,
+    "step_sd": 3.0,
+    "tracer_err": 0.25,
+    "truth": "state",
+    "est_model": "power_state",
+    "est_k": true,
+    "k_known_value": null,
+    "est_beta": "common",
+    "est_drift": false,
+    "bg_knot_h": 12,
+    "beta_start_grid": [
+     2.0,
+     6.0,
+     20.0
+    ],
+    "beta_ff_start_grid": [
+     20.0,
+     60.0,
+     200.0
+    ],
+    "k_start": 0.3,
+    "holdout_frac": 0.25
+   },
+   "n_rep": 30,
+   "seeds": [
+    [
+     20261120,
+     2104105212,
+     0
+    ],
+    [
+     20261120,
+     2104105212,
+     1
+    ],
+    [
+     20261120,
+     2104105212,
+     2
+    ],
+    [
+     20261120,
+     2104105212,
+     3
+    ],
+    [
+     20261120,
+     2104105212,
+     4
+    ],
+    [
+     20261120,
+     2104105212,
+     5
+    ],
+    [
+     20261120,
+     2104105212,
+     6
+    ],
+    [
+     20261120,
+     2104105212,
+     7
+    ],
+    [
+     20261120,
+     2104105212,
+     8
+    ],
+    [
+     20261120,
+     2104105212,
+     9
+    ],
+    [
+     20261120,
+     2104105212,
+     10
+    ],
+    [
+     20261120,
+     2104105212,
+     11
+    ],
+    [
+     20261120,
+     2104105212,
+     12
+    ],
+    [
+     20261120,
+     2104105212,
+     13
+    ],
+    [
+     20261120,
+     2104105212,
+     14
+    ],
+    [
+     20261120,
+     2104105212,
+     15
+    ],
+    [
+     20261120,
+     2104105212,
+     16
+    ],
+    [
+     20261120,
+     2104105212,
+     17
+    ],
+    [
+     20261120,
+     2104105212,
+     18
+    ],
+    [
+     20261120,
+     2104105212,
+     19
+    ],
+    [
+     20261120,
+     2104105212,
+     20
+    ],
+    [
+     20261120,
+     2104105212,
+     21
+    ],
+    [
+     20261120,
+     2104105212,
+     22
+    ],
+    [
+     20261120,
+     2104105212,
+     23
+    ],
+    [
+     20261120,
+     2104105212,
+     24
+    ],
+    [
+     20261120,
+     2104105212,
+     25
+    ],
+    [
+     20261120,
+     2104105212,
+     26
+    ],
+    [
+     20261120,
+     2104105212,
+     27
+    ],
+    [
+     20261120,
+     2104105212,
+     28
+    ],
+    [
+     20261120,
+     2104105212,
+     29
+    ]
+   ],
+   "n_reps": 30,
+   "correct_model": "state",
+   "sel_bic_counts": {
+    "power": 0,
+    "state": 4,
+    "count": 0,
+    "power_state": 26
+   },
+   "sel_bic_accuracy": 0.13333333333333333,
+   "sel_aic_counts": {
+    "power": 0,
+    "state": 2,
+    "count": 0,
+    "power_state": 28
+   },
+   "sel_aic_accuracy": 0.06666666666666667,
+   "sel_holdout_counts": {
+    "power": 0,
+    "state": 24,
+    "count": 0,
+    "power_state": 6
+   },
+   "sel_holdout_accuracy": 0.8,
+   "median_holdout_rmse_power": 41.45855066190653,
+   "median_dbic_power": 164213.4613460235,
+   "median_holdout_rmse_state": 12.297700435823756,
+   "median_dbic_state": 73.28963565666345,
+   "median_holdout_rmse_count": 58.139499548587835,
+   "median_dbic_count": 344680.52786112356,
+   "median_holdout_rmse_power_state": 12.299512611368936,
+   "median_dbic_power_state": 0.0,
+   "mean_fit_s": 117.28054149150849
+  },
+  "full__truth_count": {
+   "overrides": {
+    "network": "full",
+    "truth": "count"
+   },
+   "cfg": {
+    "V_total": 3000.0,
+    "n_ff": 1,
+    "beta_ff": 60.0,
+    "M": 4,
+    "beta": 3.5,
+    "V_nf_scale": 1.0,
+    "beta_cv": 0.0,
+    "k_loss_h": 0.5,
+    "lam_regimes_h": [
+     0.5,
+     1.5,
+     3.0,
+     4.0
+    ],
+    "p_extractor_on": 0.8,
+    "door_rate_per_h": 0.4,
+    "door_dur_min": [
+     5,
+     30
+    ],
+    "bg_mode": "rw",
+    "bg0": 12.0,
+    "bg_step_sd": 0.3,
+    "bg_min": 3.0,
+    "schedule": "realistic",
+    "n_exc_per_week": 0,
+    "exc_dur_min": 30,
+    "exc_sep_min": 60,
+    "stop_rate_per_h": 0.3333333333333333,
+    "stop_dur_mean_min": 12.0,
+    "job_mean_min": 20.0,
+    "p_idle_job": 0.2,
+    "ramp_min": 3,
+    "startup_min": 10,
+    "startup_amp": 1.0,
+    "weeks": 4,
+    "spinup_days": 2,
+    "network": "full",
+    "logging_min": 1,
+    "species": "PM",
+    "noise_cv": 0.1,
+    "noise_add": 1.0,
+    "noise_phi": 0.7,
+    "slow_gain_sd": 0.05,
+    "slow_add_sd": 1.0,
+    "slow_tau_min": 180.0,
+    "quant": 1.0,
+    "gain_sd": 0.15,
+    "aerosol_gain_sd": 0.0,
+    "offset_sd": 3.0,
+    "clip_zero": true,
+    "drift_sd_per_week": 0.25,
+    "step_rate_per_week": 0.0,
+    "step_sd": 3.0,
+    "tracer_err": 0.25,
+    "truth": "count",
+    "est_model": "power_state",
+    "est_k": true,
+    "k_known_value": null,
+    "est_beta": "common",
+    "est_drift": false,
+    "bg_knot_h": 12,
+    "beta_start_grid": [
+     2.0,
+     6.0,
+     20.0
+    ],
+    "beta_ff_start_grid": [
+     20.0,
+     60.0,
+     200.0
+    ],
+    "k_start": 0.3,
+    "holdout_frac": 0.25
+   },
+   "n_rep": 30,
+   "seeds": [
+    [
+     20261120,
+     2104105212,
+     0
+    ],
+    [
+     20261120,
+     2104105212,
+     1
+    ],
+    [
+     20261120,
+     2104105212,
+     2
+    ],
+    [
+     20261120,
+     2104105212,
+     3
+    ],
+    [
+     20261120,
+     2104105212,
+     4
+    ],
+    [
+     20261120,
+     2104105212,
+     5
+    ],
+    [
+     20261120,
+     2104105212,
+     6
+    ],
+    [
+     20261120,
+     2104105212,
+     7
+    ],
+    [
+     20261120,
+     2104105212,
+     8
+    ],
+    [
+     20261120,
+     2104105212,
+     9
+    ],
+    [
+     20261120,
+     2104105212,
+     10
+    ],
+    [
+     20261120,
+     2104105212,
+     11
+    ],
+    [
+     20261120,
+     2104105212,
+     12
+    ],
+    [
+     20261120,
+     2104105212,
+     13
+    ],
+    [
+     20261120,
+     2104105212,
+     14
+    ],
+    [
+     20261120,
+     2104105212,
+     15
+    ],
+    [
+     20261120,
+     2104105212,
+     16
+    ],
+    [
+     20261120,
+     2104105212,
+     17
+    ],
+    [
+     20261120,
+     2104105212,
+     18
+    ],
+    [
+     20261120,
+     2104105212,
+     19
+    ],
+    [
+     20261120,
+     2104105212,
+     20
+    ],
+    [
+     20261120,
+     2104105212,
+     21
+    ],
+    [
+     20261120,
+     2104105212,
+     22
+    ],
+    [
+     20261120,
+     2104105212,
+     23
+    ],
+    [
+     20261120,
+     2104105212,
+     24
+    ],
+    [
+     20261120,
+     2104105212,
+     25
+    ],
+    [
+     20261120,
+     2104105212,
+     26
+    ],
+    [
+     20261120,
+     2104105212,
+     27
+    ],
+    [
+     20261120,
+     2104105212,
+     28
+    ],
+    [
+     20261120,
+     2104105212,
+     29
+    ]
+   ],
+   "n_reps": 30,
+   "correct_model": "count",
+   "sel_bic_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 30,
+    "power_state": 0
+   },
+   "sel_bic_accuracy": 1.0,
+   "sel_aic_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 30,
+    "power_state": 0
+   },
+   "sel_aic_accuracy": 1.0,
+   "sel_holdout_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 30,
+    "power_state": 0
+   },
+   "sel_holdout_accuracy": 1.0,
+   "median_holdout_rmse_power": 120.48752257688781,
+   "median_dbic_power": 235736.5430343598,
+   "median_holdout_rmse_state": 133.27506354882496,
+   "median_dbic_state": 250047.46849832986,
+   "median_holdout_rmse_count": 17.82520788324145,
+   "median_dbic_count": 0.0,
+   "median_holdout_rmse_power_state": 119.83494554487126,
+   "median_dbic_power_state": 235263.8383525702,
+   "mean_fit_s": 129.44459314346312
+  },
+  "full__truth_mixed": {
+   "overrides": {
+    "network": "full",
+    "truth": "mixed"
+   },
+   "cfg": {
+    "V_total": 3000.0,
+    "n_ff": 1,
+    "beta_ff": 60.0,
+    "M": 4,
+    "beta": 3.5,
+    "V_nf_scale": 1.0,
+    "beta_cv": 0.0,
+    "k_loss_h": 0.5,
+    "lam_regimes_h": [
+     0.5,
+     1.5,
+     3.0,
+     4.0
+    ],
+    "p_extractor_on": 0.8,
+    "door_rate_per_h": 0.4,
+    "door_dur_min": [
+     5,
+     30
+    ],
+    "bg_mode": "rw",
+    "bg0": 12.0,
+    "bg_step_sd": 0.3,
+    "bg_min": 3.0,
+    "schedule": "realistic",
+    "n_exc_per_week": 0,
+    "exc_dur_min": 30,
+    "exc_sep_min": 60,
+    "stop_rate_per_h": 0.3333333333333333,
+    "stop_dur_mean_min": 12.0,
+    "job_mean_min": 20.0,
+    "p_idle_job": 0.2,
+    "ramp_min": 3,
+    "startup_min": 10,
+    "startup_amp": 1.0,
+    "weeks": 4,
+    "spinup_days": 2,
+    "network": "full",
+    "logging_min": 1,
+    "species": "PM",
+    "noise_cv": 0.1,
+    "noise_add": 1.0,
+    "noise_phi": 0.7,
+    "slow_gain_sd": 0.05,
+    "slow_add_sd": 1.0,
+    "slow_tau_min": 180.0,
+    "quant": 1.0,
+    "gain_sd": 0.15,
+    "aerosol_gain_sd": 0.0,
+    "offset_sd": 3.0,
+    "clip_zero": true,
+    "drift_sd_per_week": 0.25,
+    "step_rate_per_week": 0.0,
+    "step_sd": 3.0,
+    "tracer_err": 0.25,
+    "truth": "mixed",
+    "est_model": "power_state",
+    "est_k": true,
+    "k_known_value": null,
+    "est_beta": "common",
+    "est_drift": false,
+    "bg_knot_h": 12,
+    "beta_start_grid": [
+     2.0,
+     6.0,
+     20.0
+    ],
+    "beta_ff_start_grid": [
+     20.0,
+     60.0,
+     200.0
+    ],
+    "k_start": 0.3,
+    "holdout_frac": 0.25
+   },
+   "n_rep": 30,
+   "seeds": [
+    [
+     20261120,
+     2104105212,
+     0
+    ],
+    [
+     20261120,
+     2104105212,
+     1
+    ],
+    [
+     20261120,
+     2104105212,
+     2
+    ],
+    [
+     20261120,
+     2104105212,
+     3
+    ],
+    [
+     20261120,
+     2104105212,
+     4
+    ],
+    [
+     20261120,
+     2104105212,
+     5
+    ],
+    [
+     20261120,
+     2104105212,
+     6
+    ],
+    [
+     20261120,
+     2104105212,
+     7
+    ],
+    [
+     20261120,
+     2104105212,
+     8
+    ],
+    [
+     20261120,
+     2104105212,
+     9
+    ],
+    [
+     20261120,
+     2104105212,
+     10
+    ],
+    [
+     20261120,
+     2104105212,
+     11
+    ],
+    [
+     20261120,
+     2104105212,
+     12
+    ],
+    [
+     20261120,
+     2104105212,
+     13
+    ],
+    [
+     20261120,
+     2104105212,
+     14
+    ],
+    [
+     20261120,
+     2104105212,
+     15
+    ],
+    [
+     20261120,
+     2104105212,
+     16
+    ],
+    [
+     20261120,
+     2104105212,
+     17
+    ],
+    [
+     20261120,
+     2104105212,
+     18
+    ],
+    [
+     20261120,
+     2104105212,
+     19
+    ],
+    [
+     20261120,
+     2104105212,
+     20
+    ],
+    [
+     20261120,
+     2104105212,
+     21
+    ],
+    [
+     20261120,
+     2104105212,
+     22
+    ],
+    [
+     20261120,
+     2104105212,
+     23
+    ],
+    [
+     20261120,
+     2104105212,
+     24
+    ],
+    [
+     20261120,
+     2104105212,
+     25
+    ],
+    [
+     20261120,
+     2104105212,
+     26
+    ],
+    [
+     20261120,
+     2104105212,
+     27
+    ],
+    [
+     20261120,
+     2104105212,
+     28
+    ],
+    [
+     20261120,
+     2104105212,
+     29
+    ]
+   ],
+   "n_reps": 30,
+   "correct_model": "power_state",
+   "sel_bic_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 0,
+    "power_state": 30
+   },
+   "sel_bic_accuracy": 1.0,
+   "sel_aic_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 0,
+    "power_state": 30
+   },
+   "sel_aic_accuracy": 1.0,
+   "sel_holdout_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 0,
+    "power_state": 30
+   },
+   "sel_holdout_accuracy": 1.0,
+   "median_holdout_rmse_power": 21.709145242060536,
+   "median_dbic_power": 82581.40264313397,
+   "median_holdout_rmse_state": 24.008445891895615,
+   "median_dbic_state": 77233.52419469741,
+   "median_holdout_rmse_count": 48.75490874381367,
+   "median_dbic_count": 333526.255006573,
+   "median_holdout_rmse_power_state": 11.448933771123668,
+   "median_dbic_power_state": 0.0,
+   "mean_fit_s": 125.75598364671072
+  },
+  "ff_only__truth_power": {
+   "overrides": {
+    "network": "ff_only",
+    "truth": "power"
+   },
+   "cfg": {
+    "V_total": 3000.0,
+    "n_ff": 1,
+    "beta_ff": 60.0,
+    "M": 4,
+    "beta": 3.5,
+    "V_nf_scale": 1.0,
+    "beta_cv": 0.0,
+    "k_loss_h": 0.5,
+    "lam_regimes_h": [
+     0.5,
+     1.5,
+     3.0,
+     4.0
+    ],
+    "p_extractor_on": 0.8,
+    "door_rate_per_h": 0.4,
+    "door_dur_min": [
+     5,
+     30
+    ],
+    "bg_mode": "rw",
+    "bg0": 12.0,
+    "bg_step_sd": 0.3,
+    "bg_min": 3.0,
+    "schedule": "realistic",
+    "n_exc_per_week": 0,
+    "exc_dur_min": 30,
+    "exc_sep_min": 60,
+    "stop_rate_per_h": 0.3333333333333333,
+    "stop_dur_mean_min": 12.0,
+    "job_mean_min": 20.0,
+    "p_idle_job": 0.2,
+    "ramp_min": 3,
+    "startup_min": 10,
+    "startup_amp": 1.0,
+    "weeks": 4,
+    "spinup_days": 2,
+    "network": "ff_only",
+    "logging_min": 1,
+    "species": "PM",
+    "noise_cv": 0.1,
+    "noise_add": 1.0,
+    "noise_phi": 0.7,
+    "slow_gain_sd": 0.05,
+    "slow_add_sd": 1.0,
+    "slow_tau_min": 180.0,
+    "quant": 1.0,
+    "gain_sd": 0.15,
+    "aerosol_gain_sd": 0.0,
+    "offset_sd": 3.0,
+    "clip_zero": true,
+    "drift_sd_per_week": 0.25,
+    "step_rate_per_week": 0.0,
+    "step_sd": 3.0,
+    "tracer_err": 0.25,
+    "truth": "power",
+    "est_model": "power_state",
+    "est_k": true,
+    "k_known_value": null,
+    "est_beta": "common",
+    "est_drift": false,
+    "bg_knot_h": 12,
+    "beta_start_grid": [
+     2.0,
+     6.0,
+     20.0
+    ],
+    "beta_ff_start_grid": [
+     20.0,
+     60.0,
+     200.0
+    ],
+    "k_start": 0.3,
+    "holdout_frac": 0.25
+   },
+   "n_rep": 30,
+   "seeds": [
+    [
+     20261120,
+     2104105212,
+     0
+    ],
+    [
+     20261120,
+     2104105212,
+     1
+    ],
+    [
+     20261120,
+     2104105212,
+     2
+    ],
+    [
+     20261120,
+     2104105212,
+     3
+    ],
+    [
+     20261120,
+     2104105212,
+     4
+    ],
+    [
+     20261120,
+     2104105212,
+     5
+    ],
+    [
+     20261120,
+     2104105212,
+     6
+    ],
+    [
+     20261120,
+     2104105212,
+     7
+    ],
+    [
+     20261120,
+     2104105212,
+     8
+    ],
+    [
+     20261120,
+     2104105212,
+     9
+    ],
+    [
+     20261120,
+     2104105212,
+     10
+    ],
+    [
+     20261120,
+     2104105212,
+     11
+    ],
+    [
+     20261120,
+     2104105212,
+     12
+    ],
+    [
+     20261120,
+     2104105212,
+     13
+    ],
+    [
+     20261120,
+     2104105212,
+     14
+    ],
+    [
+     20261120,
+     2104105212,
+     15
+    ],
+    [
+     20261120,
+     2104105212,
+     16
+    ],
+    [
+     20261120,
+     2104105212,
+     17
+    ],
+    [
+     20261120,
+     2104105212,
+     18
+    ],
+    [
+     20261120,
+     2104105212,
+     19
+    ],
+    [
+     20261120,
+     2104105212,
+     20
+    ],
+    [
+     20261120,
+     2104105212,
+     21
+    ],
+    [
+     20261120,
+     2104105212,
+     22
+    ],
+    [
+     20261120,
+     2104105212,
+     23
+    ],
+    [
+     20261120,
+     2104105212,
+     24
+    ],
+    [
+     20261120,
+     2104105212,
+     25
+    ],
+    [
+     20261120,
+     2104105212,
+     26
+    ],
+    [
+     20261120,
+     2104105212,
+     27
+    ],
+    [
+     20261120,
+     2104105212,
+     28
+    ],
+    [
+     20261120,
+     2104105212,
+     29
+    ]
+   ],
+   "n_reps": 30,
+   "correct_model": "power",
+   "sel_bic_counts": {
+    "power": 28,
+    "state": 0,
+    "count": 0,
+    "power_state": 2
+   },
+   "sel_bic_accuracy": 0.9333333333333333,
+   "sel_aic_counts": {
+    "power": 11,
+    "state": 0,
+    "count": 0,
+    "power_state": 19
+   },
+   "sel_aic_accuracy": 0.36666666666666664,
+   "sel_holdout_counts": {
+    "power": 18,
+    "state": 0,
+    "count": 0,
+    "power_state": 12
+   },
+   "sel_holdout_accuracy": 0.6,
+   "median_holdout_rmse_power": 2.520393416036846,
+   "median_dbic_power": 0.0,
+   "median_holdout_rmse_state": 2.833697788952381,
+   "median_dbic_state": 1261.9650007279724,
+   "median_holdout_rmse_count": 2.908925364978333,
+   "median_dbic_count": 1539.1480468334948,
+   "median_holdout_rmse_power_state": 2.5274950902712394,
+   "median_dbic_power_state": 29.294897149196913,
+   "mean_fit_s": 30.057062498728435
+  },
+  "ff_only__truth_state": {
+   "overrides": {
+    "network": "ff_only",
+    "truth": "state"
+   },
+   "cfg": {
+    "V_total": 3000.0,
+    "n_ff": 1,
+    "beta_ff": 60.0,
+    "M": 4,
+    "beta": 3.5,
+    "V_nf_scale": 1.0,
+    "beta_cv": 0.0,
+    "k_loss_h": 0.5,
+    "lam_regimes_h": [
+     0.5,
+     1.5,
+     3.0,
+     4.0
+    ],
+    "p_extractor_on": 0.8,
+    "door_rate_per_h": 0.4,
+    "door_dur_min": [
+     5,
+     30
+    ],
+    "bg_mode": "rw",
+    "bg0": 12.0,
+    "bg_step_sd": 0.3,
+    "bg_min": 3.0,
+    "schedule": "realistic",
+    "n_exc_per_week": 0,
+    "exc_dur_min": 30,
+    "exc_sep_min": 60,
+    "stop_rate_per_h": 0.3333333333333333,
+    "stop_dur_mean_min": 12.0,
+    "job_mean_min": 20.0,
+    "p_idle_job": 0.2,
+    "ramp_min": 3,
+    "startup_min": 10,
+    "startup_amp": 1.0,
+    "weeks": 4,
+    "spinup_days": 2,
+    "network": "ff_only",
+    "logging_min": 1,
+    "species": "PM",
+    "noise_cv": 0.1,
+    "noise_add": 1.0,
+    "noise_phi": 0.7,
+    "slow_gain_sd": 0.05,
+    "slow_add_sd": 1.0,
+    "slow_tau_min": 180.0,
+    "quant": 1.0,
+    "gain_sd": 0.15,
+    "aerosol_gain_sd": 0.0,
+    "offset_sd": 3.0,
+    "clip_zero": true,
+    "drift_sd_per_week": 0.25,
+    "step_rate_per_week": 0.0,
+    "step_sd": 3.0,
+    "tracer_err": 0.25,
+    "truth": "state",
+    "est_model": "power_state",
+    "est_k": true,
+    "k_known_value": null,
+    "est_beta": "common",
+    "est_drift": false,
+    "bg_knot_h": 12,
+    "beta_start_grid": [
+     2.0,
+     6.0,
+     20.0
+    ],
+    "beta_ff_start_grid": [
+     20.0,
+     60.0,
+     200.0
+    ],
+    "k_start": 0.3,
+    "holdout_frac": 0.25
+   },
+   "n_rep": 30,
+   "seeds": [
+    [
+     20261120,
+     2104105212,
+     0
+    ],
+    [
+     20261120,
+     2104105212,
+     1
+    ],
+    [
+     20261120,
+     2104105212,
+     2
+    ],
+    [
+     20261120,
+     2104105212,
+     3
+    ],
+    [
+     20261120,
+     2104105212,
+     4
+    ],
+    [
+     20261120,
+     2104105212,
+     5
+    ],
+    [
+     20261120,
+     2104105212,
+     6
+    ],
+    [
+     20261120,
+     2104105212,
+     7
+    ],
+    [
+     20261120,
+     2104105212,
+     8
+    ],
+    [
+     20261120,
+     2104105212,
+     9
+    ],
+    [
+     20261120,
+     2104105212,
+     10
+    ],
+    [
+     20261120,
+     2104105212,
+     11
+    ],
+    [
+     20261120,
+     2104105212,
+     12
+    ],
+    [
+     20261120,
+     2104105212,
+     13
+    ],
+    [
+     20261120,
+     2104105212,
+     14
+    ],
+    [
+     20261120,
+     2104105212,
+     15
+    ],
+    [
+     20261120,
+     2104105212,
+     16
+    ],
+    [
+     20261120,
+     2104105212,
+     17
+    ],
+    [
+     20261120,
+     2104105212,
+     18
+    ],
+    [
+     20261120,
+     2104105212,
+     19
+    ],
+    [
+     20261120,
+     2104105212,
+     20
+    ],
+    [
+     20261120,
+     2104105212,
+     21
+    ],
+    [
+     20261120,
+     2104105212,
+     22
+    ],
+    [
+     20261120,
+     2104105212,
+     23
+    ],
+    [
+     20261120,
+     2104105212,
+     24
+    ],
+    [
+     20261120,
+     2104105212,
+     25
+    ],
+    [
+     20261120,
+     2104105212,
+     26
+    ],
+    [
+     20261120,
+     2104105212,
+     27
+    ],
+    [
+     20261120,
+     2104105212,
+     28
+    ],
+    [
+     20261120,
+     2104105212,
+     29
+    ]
+   ],
+   "n_reps": 30,
+   "correct_model": "state",
+   "sel_bic_counts": {
+    "power": 0,
+    "state": 29,
+    "count": 0,
+    "power_state": 1
+   },
+   "sel_bic_accuracy": 0.9666666666666667,
+   "sel_aic_counts": {
+    "power": 0,
+    "state": 10,
+    "count": 0,
+    "power_state": 20
+   },
+   "sel_aic_accuracy": 0.3333333333333333,
+   "sel_holdout_counts": {
+    "power": 0,
+    "state": 21,
+    "count": 0,
+    "power_state": 9
+   },
+   "sel_holdout_accuracy": 0.7,
+   "median_holdout_rmse_power": 3.06784081942913,
+   "median_dbic_power": 1389.2310061733442,
+   "median_holdout_rmse_state": 2.6537712337236155,
+   "median_dbic_state": 0.0,
+   "median_holdout_rmse_count": 3.6352990603655515,
+   "median_dbic_count": 3702.5789359207465,
+   "median_holdout_rmse_power_state": 2.665008811377194,
+   "median_dbic_power_state": 30.201696291282133,
+   "mean_fit_s": 30.955249857902526
+  },
+  "ff_only__truth_count": {
+   "overrides": {
+    "network": "ff_only",
+    "truth": "count"
+   },
+   "cfg": {
+    "V_total": 3000.0,
+    "n_ff": 1,
+    "beta_ff": 60.0,
+    "M": 4,
+    "beta": 3.5,
+    "V_nf_scale": 1.0,
+    "beta_cv": 0.0,
+    "k_loss_h": 0.5,
+    "lam_regimes_h": [
+     0.5,
+     1.5,
+     3.0,
+     4.0
+    ],
+    "p_extractor_on": 0.8,
+    "door_rate_per_h": 0.4,
+    "door_dur_min": [
+     5,
+     30
+    ],
+    "bg_mode": "rw",
+    "bg0": 12.0,
+    "bg_step_sd": 0.3,
+    "bg_min": 3.0,
+    "schedule": "realistic",
+    "n_exc_per_week": 0,
+    "exc_dur_min": 30,
+    "exc_sep_min": 60,
+    "stop_rate_per_h": 0.3333333333333333,
+    "stop_dur_mean_min": 12.0,
+    "job_mean_min": 20.0,
+    "p_idle_job": 0.2,
+    "ramp_min": 3,
+    "startup_min": 10,
+    "startup_amp": 1.0,
+    "weeks": 4,
+    "spinup_days": 2,
+    "network": "ff_only",
+    "logging_min": 1,
+    "species": "PM",
+    "noise_cv": 0.1,
+    "noise_add": 1.0,
+    "noise_phi": 0.7,
+    "slow_gain_sd": 0.05,
+    "slow_add_sd": 1.0,
+    "slow_tau_min": 180.0,
+    "quant": 1.0,
+    "gain_sd": 0.15,
+    "aerosol_gain_sd": 0.0,
+    "offset_sd": 3.0,
+    "clip_zero": true,
+    "drift_sd_per_week": 0.25,
+    "step_rate_per_week": 0.0,
+    "step_sd": 3.0,
+    "tracer_err": 0.25,
+    "truth": "count",
+    "est_model": "power_state",
+    "est_k": true,
+    "k_known_value": null,
+    "est_beta": "common",
+    "est_drift": false,
+    "bg_knot_h": 12,
+    "beta_start_grid": [
+     2.0,
+     6.0,
+     20.0
+    ],
+    "beta_ff_start_grid": [
+     20.0,
+     60.0,
+     200.0
+    ],
+    "k_start": 0.3,
+    "holdout_frac": 0.25
+   },
+   "n_rep": 30,
+   "seeds": [
+    [
+     20261120,
+     2104105212,
+     0
+    ],
+    [
+     20261120,
+     2104105212,
+     1
+    ],
+    [
+     20261120,
+     2104105212,
+     2
+    ],
+    [
+     20261120,
+     2104105212,
+     3
+    ],
+    [
+     20261120,
+     2104105212,
+     4
+    ],
+    [
+     20261120,
+     2104105212,
+     5
+    ],
+    [
+     20261120,
+     2104105212,
+     6
+    ],
+    [
+     20261120,
+     2104105212,
+     7
+    ],
+    [
+     20261120,
+     2104105212,
+     8
+    ],
+    [
+     20261120,
+     2104105212,
+     9
+    ],
+    [
+     20261120,
+     2104105212,
+     10
+    ],
+    [
+     20261120,
+     2104105212,
+     11
+    ],
+    [
+     20261120,
+     2104105212,
+     12
+    ],
+    [
+     20261120,
+     2104105212,
+     13
+    ],
+    [
+     20261120,
+     2104105212,
+     14
+    ],
+    [
+     20261120,
+     2104105212,
+     15
+    ],
+    [
+     20261120,
+     2104105212,
+     16
+    ],
+    [
+     20261120,
+     2104105212,
+     17
+    ],
+    [
+     20261120,
+     2104105212,
+     18
+    ],
+    [
+     20261120,
+     2104105212,
+     19
+    ],
+    [
+     20261120,
+     2104105212,
+     20
+    ],
+    [
+     20261120,
+     2104105212,
+     21
+    ],
+    [
+     20261120,
+     2104105212,
+     22
+    ],
+    [
+     20261120,
+     2104105212,
+     23
+    ],
+    [
+     20261120,
+     2104105212,
+     24
+    ],
+    [
+     20261120,
+     2104105212,
+     25
+    ],
+    [
+     20261120,
+     2104105212,
+     26
+    ],
+    [
+     20261120,
+     2104105212,
+     27
+    ],
+    [
+     20261120,
+     2104105212,
+     28
+    ],
+    [
+     20261120,
+     2104105212,
+     29
+    ]
+   ],
+   "n_reps": 30,
+   "correct_model": "count",
+   "sel_bic_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 30,
+    "power_state": 0
+   },
+   "sel_bic_accuracy": 1.0,
+   "sel_aic_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 30,
+    "power_state": 0
+   },
+   "sel_aic_accuracy": 1.0,
+   "sel_holdout_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 30,
+    "power_state": 0
+   },
+   "sel_holdout_accuracy": 1.0,
+   "median_holdout_rmse_power": 2.934524732005765,
+   "median_dbic_power": 1514.458973501034,
+   "median_holdout_rmse_state": 3.556471902103149,
+   "median_dbic_state": 2869.8809605380247,
+   "median_holdout_rmse_count": 2.556627356369514,
+   "median_dbic_count": 0.0,
+   "median_holdout_rmse_power_state": 2.9128801714744714,
+   "median_dbic_power_state": 1475.0134730423233,
+   "mean_fit_s": 27.55344191392263
+  },
+  "ff_only__truth_mixed": {
+   "overrides": {
+    "network": "ff_only",
+    "truth": "mixed"
+   },
+   "cfg": {
+    "V_total": 3000.0,
+    "n_ff": 1,
+    "beta_ff": 60.0,
+    "M": 4,
+    "beta": 3.5,
+    "V_nf_scale": 1.0,
+    "beta_cv": 0.0,
+    "k_loss_h": 0.5,
+    "lam_regimes_h": [
+     0.5,
+     1.5,
+     3.0,
+     4.0
+    ],
+    "p_extractor_on": 0.8,
+    "door_rate_per_h": 0.4,
+    "door_dur_min": [
+     5,
+     30
+    ],
+    "bg_mode": "rw",
+    "bg0": 12.0,
+    "bg_step_sd": 0.3,
+    "bg_min": 3.0,
+    "schedule": "realistic",
+    "n_exc_per_week": 0,
+    "exc_dur_min": 30,
+    "exc_sep_min": 60,
+    "stop_rate_per_h": 0.3333333333333333,
+    "stop_dur_mean_min": 12.0,
+    "job_mean_min": 20.0,
+    "p_idle_job": 0.2,
+    "ramp_min": 3,
+    "startup_min": 10,
+    "startup_amp": 1.0,
+    "weeks": 4,
+    "spinup_days": 2,
+    "network": "ff_only",
+    "logging_min": 1,
+    "species": "PM",
+    "noise_cv": 0.1,
+    "noise_add": 1.0,
+    "noise_phi": 0.7,
+    "slow_gain_sd": 0.05,
+    "slow_add_sd": 1.0,
+    "slow_tau_min": 180.0,
+    "quant": 1.0,
+    "gain_sd": 0.15,
+    "aerosol_gain_sd": 0.0,
+    "offset_sd": 3.0,
+    "clip_zero": true,
+    "drift_sd_per_week": 0.25,
+    "step_rate_per_week": 0.0,
+    "step_sd": 3.0,
+    "tracer_err": 0.25,
+    "truth": "mixed",
+    "est_model": "power_state",
+    "est_k": true,
+    "k_known_value": null,
+    "est_beta": "common",
+    "est_drift": false,
+    "bg_knot_h": 12,
+    "beta_start_grid": [
+     2.0,
+     6.0,
+     20.0
+    ],
+    "beta_ff_start_grid": [
+     20.0,
+     60.0,
+     200.0
+    ],
+    "k_start": 0.3,
+    "holdout_frac": 0.25
+   },
+   "n_rep": 30,
+   "seeds": [
+    [
+     20261120,
+     2104105212,
+     0
+    ],
+    [
+     20261120,
+     2104105212,
+     1
+    ],
+    [
+     20261120,
+     2104105212,
+     2
+    ],
+    [
+     20261120,
+     2104105212,
+     3
+    ],
+    [
+     20261120,
+     2104105212,
+     4
+    ],
+    [
+     20261120,
+     2104105212,
+     5
+    ],
+    [
+     20261120,
+     2104105212,
+     6
+    ],
+    [
+     20261120,
+     2104105212,
+     7
+    ],
+    [
+     20261120,
+     2104105212,
+     8
+    ],
+    [
+     20261120,
+     2104105212,
+     9
+    ],
+    [
+     20261120,
+     2104105212,
+     10
+    ],
+    [
+     20261120,
+     2104105212,
+     11
+    ],
+    [
+     20261120,
+     2104105212,
+     12
+    ],
+    [
+     20261120,
+     2104105212,
+     13
+    ],
+    [
+     20261120,
+     2104105212,
+     14
+    ],
+    [
+     20261120,
+     2104105212,
+     15
+    ],
+    [
+     20261120,
+     2104105212,
+     16
+    ],
+    [
+     20261120,
+     2104105212,
+     17
+    ],
+    [
+     20261120,
+     2104105212,
+     18
+    ],
+    [
+     20261120,
+     2104105212,
+     19
+    ],
+    [
+     20261120,
+     2104105212,
+     20
+    ],
+    [
+     20261120,
+     2104105212,
+     21
+    ],
+    [
+     20261120,
+     2104105212,
+     22
+    ],
+    [
+     20261120,
+     2104105212,
+     23
+    ],
+    [
+     20261120,
+     2104105212,
+     24
+    ],
+    [
+     20261120,
+     2104105212,
+     25
+    ],
+    [
+     20261120,
+     2104105212,
+     26
+    ],
+    [
+     20261120,
+     2104105212,
+     27
+    ],
+    [
+     20261120,
+     2104105212,
+     28
+    ],
+    [
+     20261120,
+     2104105212,
+     29
+    ]
+   ],
+   "n_reps": 30,
+   "correct_model": "power_state",
+   "sel_bic_counts": {
+    "power": 0,
+    "state": 1,
+    "count": 0,
+    "power_state": 29
+   },
+   "sel_bic_accuracy": 0.9666666666666667,
+   "sel_aic_counts": {
+    "power": 0,
+    "state": 0,
+    "count": 0,
+    "power_state": 30
+   },
+   "sel_aic_accuracy": 1.0,
+   "sel_holdout_counts": {
+    "power": 1,
+    "state": 1,
+    "count": 0,
+    "power_state": 28
+   },
+   "sel_holdout_accuracy": 0.9333333333333333,
+   "median_holdout_rmse_power": 2.641124659519134,
+   "median_dbic_power": 246.6834860860199,
+   "median_holdout_rmse_state": 2.7411421774224003,
+   "median_dbic_state": 350.09066974004054,
+   "median_holdout_rmse_count": 3.0802465059691,
+   "median_dbic_count": 2167.9991811425557,
+   "median_holdout_rmse_power_state": 2.582131413086172,
+   "median_dbic_power_state": 0.0,
+   "mean_fit_s": 29.774241002400718
+  }
+ }
+}

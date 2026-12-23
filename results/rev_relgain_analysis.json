@@ -1,0 +1,656 @@
+{
+ "full__gain0.15": {
+  "n": 100,
+  "conv_std": 100,
+  "conv_rel": 100,
+  "iters": 4.59,
+  "e_rmse_std": [
+   0.178,
+   0.166,
+   0.17,
+   0.168
+  ],
+  "e_rmse_rel": [
+   0.155,
+   0.16,
+   0.158,
+   0.152
+  ],
+  "e_rel_machine_specific_rmse": [
+   0.029,
+   0.026,
+   0.052,
+   0.032
+  ],
+  "e_std_machine_specific_rmse": [
+   0.159,
+   0.143,
+   0.156,
+   0.15
+  ],
+  "e_worst_diff_rel_minus_std": [
+   -0.017,
+   0.013
+  ],
+  "i_rmse_std": [
+   0.141,
+   0.139,
+   0.129,
+   0.134
+  ],
+  "i_rmse_rel": [
+   0.154,
+   0.16,
+   0.158,
+   0.154
+  ],
+  "i_rel_machine_specific_rmse": [
+   0.024,
+   0.026,
+   0.048,
+   0.029
+  ],
+  "i_std_machine_specific_rmse": [
+   0.117,
+   0.111,
+   0.11,
+   0.113
+  ],
+  "i_worst_diff_rel_minus_std": [
+   0.019,
+   0.012
+  ],
+  "share_rmse_std": [
+   0.034,
+   0.0363,
+   0.03,
+   0.0364
+  ],
+  "share_rmse_rel": [
+   0.0057,
+   0.0063,
+   0.0107,
+   0.0075
+  ],
+  "share_relrmse_std": [
+   0.145,
+   0.124,
+   0.152,
+   0.133
+  ],
+  "share_relrmse_rel": [
+   0.025,
+   0.021,
+   0.054,
+   0.027
+  ],
+  "gain_ratio_log_err_sd": [
+   0.0,
+   0.0365,
+   0.0394,
+   0.0674,
+   0.036
+  ],
+  "gain_ratio_log_err_mean": [
+   0.0,
+   0.0155,
+   0.0062,
+   0.0068,
+   0.0104
+  ],
+  "coverage_std_e": 0.0975,
+  "coverage_rel_e_conditional": 0.0875,
+  "anchor_informed_cov": {
+   "0": 0.087,
+   "0.05": 0.445,
+   "0.1": 0.772,
+   "0.15": 0.938,
+   "0.2": 0.985,
+   "0.25": 0.99
+  }
+ },
+ "full__gain0.25": {
+  "n": 100,
+  "conv_std": 100,
+  "conv_rel": 98,
+  "iters": 6.0,
+  "e_rmse_std": [
+   0.294,
+   0.277,
+   0.28,
+   0.278
+  ],
+  "e_rmse_rel": [
+   0.246,
+   0.257,
+   0.247,
+   0.245
+  ],
+  "e_rel_machine_specific_rmse": [
+   0.035,
+   0.035,
+   0.059,
+   0.041
+  ],
+  "e_std_machine_specific_rmse": [
+   0.262,
+   0.235,
+   0.256,
+   0.248
+  ],
+  "e_worst_diff_rel_minus_std": [
+   -0.037,
+   0.021
+  ],
+  "i_rmse_std": [
+   0.233,
+   0.235,
+   0.215,
+   0.224
+  ],
+  "i_rmse_rel": [
+   0.246,
+   0.257,
+   0.248,
+   0.248
+  ],
+  "i_rel_machine_specific_rmse": [
+   0.029,
+   0.034,
+   0.053,
+   0.036
+  ],
+  "i_std_machine_specific_rmse": [
+   0.193,
+   0.185,
+   0.182,
+   0.185
+  ],
+  "i_worst_diff_rel_minus_std": [
+   0.022,
+   0.02
+  ],
+  "share_rmse_std": [
+   0.0575,
+   0.0615,
+   0.0516,
+   0.0621
+  ],
+  "share_rmse_rel": [
+   0.0068,
+   0.0079,
+   0.0122,
+   0.009
+  ],
+  "share_relrmse_std": [
+   0.246,
+   0.21,
+   0.26,
+   0.226
+  ],
+  "share_relrmse_rel": [
+   0.029,
+   0.027,
+   0.061,
+   0.033
+  ],
+  "gain_ratio_log_err_sd": [
+   0.0,
+   0.0462,
+   0.0495,
+   0.0829,
+   0.0492
+  ],
+  "gain_ratio_log_err_mean": [
+   0.0,
+   0.0147,
+   0.0045,
+   0.0083,
+   0.0125
+  ],
+  "coverage_std_e": 0.065,
+  "coverage_rel_e_conditional": 0.04,
+  "anchor_informed_cov": {
+   "0": 0.04,
+   "0.05": 0.275,
+   "0.1": 0.545,
+   "0.15": 0.742,
+   "0.2": 0.843,
+   "0.25": 0.913
+  }
+ },
+ "full__gain0.05": {
+  "n": 100,
+  "conv_std": 100,
+  "conv_rel": 100,
+  "iters": 4.1,
+  "e_rmse_std": [
+   0.06,
+   0.056,
+   0.058,
+   0.056
+  ],
+  "e_rmse_rel": [
+   0.065,
+   0.067,
+   0.09,
+   0.062
+  ],
+  "e_rel_machine_specific_rmse": [
+   0.029,
+   0.026,
+   0.058,
+   0.033
+  ],
+  "e_std_machine_specific_rmse": [
+   0.053,
+   0.048,
+   0.053,
+   0.05
+  ],
+  "e_worst_diff_rel_minus_std": [
+   0.03,
+   0.019
+  ],
+  "i_rmse_std": [
+   0.05,
+   0.046,
+   0.047,
+   0.046
+  ],
+  "i_rmse_rel": [
+   0.064,
+   0.065,
+   0.086,
+   0.063
+  ],
+  "i_rel_machine_specific_rmse": [
+   0.026,
+   0.026,
+   0.053,
+   0.031
+  ],
+  "i_std_machine_specific_rmse": [
+   0.041,
+   0.038,
+   0.038,
+   0.039
+  ],
+  "i_worst_diff_rel_minus_std": [
+   0.036,
+   0.017
+  ],
+  "share_rmse_std": [
+   0.0112,
+   0.0119,
+   0.0098,
+   0.0119
+  ],
+  "share_rmse_rel": [
+   0.0059,
+   0.0064,
+   0.0111,
+   0.0077
+  ],
+  "share_relrmse_std": [
+   0.048,
+   0.041,
+   0.049,
+   0.043
+  ],
+  "share_relrmse_rel": [
+   0.025,
+   0.022,
+   0.056,
+   0.028
+  ],
+  "gain_ratio_log_err_sd": [
+   0.0,
+   0.035,
+   0.0367,
+   0.0669,
+   0.0362
+  ],
+  "gain_ratio_log_err_mean": [
+   0.0,
+   0.0151,
+   0.0064,
+   0.007,
+   0.0088
+  ],
+  "coverage_std_e": 0.29250000000000004,
+  "coverage_rel_e_conditional": 0.28750000000000003,
+  "anchor_informed_cov": {
+   "0": 0.288,
+   "0.05": 0.863,
+   "0.1": 0.995,
+   "0.15": 0.998,
+   "0.2": 1.0,
+   "0.25": 1.0
+  }
+ },
+ "full__gain0.15_aerosol0.2": {
+  "n": 100,
+  "conv_std": 100,
+  "conv_rel": 100,
+  "iters": 4.69,
+  "e_rmse_std": [
+   0.268,
+   0.234,
+   0.264,
+   0.268
+  ],
+  "e_rmse_rel": [
+   0.248,
+   0.246,
+   0.256,
+   0.247
+  ],
+  "e_rel_machine_specific_rmse": [
+   0.176,
+   0.178,
+   0.186,
+   0.17
+  ],
+  "e_std_machine_specific_rmse": [
+   0.241,
+   0.207,
+   0.237,
+   0.24
+  ],
+  "e_worst_diff_rel_minus_std": [
+   -0.012,
+   0.016
+  ],
+  "i_rmse_std": [
+   0.245,
+   0.217,
+   0.244,
+   0.243
+  ],
+  "i_rmse_rel": [
+   0.246,
+   0.244,
+   0.256,
+   0.248
+  ],
+  "i_rel_machine_specific_rmse": [
+   0.174,
+   0.179,
+   0.184,
+   0.171
+  ],
+  "i_std_machine_specific_rmse": [
+   0.216,
+   0.192,
+   0.209,
+   0.216
+  ],
+  "i_worst_diff_rel_minus_std": [
+   0.012,
+   0.015
+  ],
+  "share_rmse_std": [
+   0.0542,
+   0.0555,
+   0.0483,
+   0.0621
+  ],
+  "share_rmse_rel": [
+   0.0426,
+   0.0501,
+   0.0386,
+   0.0468
+  ],
+  "share_relrmse_std": [
+   0.231,
+   0.189,
+   0.244,
+   0.226
+  ],
+  "share_relrmse_rel": [
+   0.182,
+   0.171,
+   0.195,
+   0.17
+  ],
+  "gain_ratio_log_err_sd": [
+   0.0,
+   0.0374,
+   0.041,
+   0.0683,
+   0.0355
+  ],
+  "gain_ratio_log_err_mean": [
+   0.0,
+   0.0162,
+   0.0072,
+   0.0071,
+   0.0107
+  ],
+  "coverage_std_e": 0.057499999999999996,
+  "coverage_rel_e_conditional": 0.0575,
+  "anchor_informed_cov": {
+   "0": 0.058,
+   "0.05": 0.278,
+   "0.1": 0.53,
+   "0.15": 0.738,
+   "0.2": 0.848,
+   "0.25": 0.89
+  }
+ },
+ "ffnf_01__gain0.15": {
+  "n": 100,
+  "conv_std": 100,
+  "conv_rel": 100,
+  "iters": 4.31,
+  "e_rmse_std": [
+   0.168,
+   0.161,
+   0.391,
+   0.341
+  ],
+  "e_rmse_rel": [
+   0.166,
+   0.165,
+   0.414,
+   0.36
+  ],
+  "e_rel_machine_specific_rmse": [
+   0.146,
+   0.152,
+   0.247,
+   0.217
+  ],
+  "e_std_machine_specific_rmse": [
+   0.199,
+   0.206,
+   0.264,
+   0.224
+  ],
+  "e_worst_diff_rel_minus_std": [
+   0.024,
+   0.013
+  ],
+  "i_rmse_std": [
+   0.14,
+   0.138,
+   0.64,
+   0.443
+  ],
+  "i_rmse_rel": [
+   0.165,
+   0.162,
+   0.514,
+   0.342
+  ],
+  "i_rel_machine_specific_rmse": [
+   0.152,
+   0.145,
+   0.422,
+   0.287
+  ],
+  "i_std_machine_specific_rmse": [
+   0.253,
+   0.259,
+   0.475,
+   0.332
+  ],
+  "i_worst_diff_rel_minus_std": [
+   -0.126,
+   0.046
+  ],
+  "share_rmse_std": [
+   0.0402,
+   0.0475,
+   0.0425,
+   0.0428
+  ],
+  "share_rmse_rel": [
+   0.0165,
+   0.0195,
+   0.0314,
+   0.0305
+  ],
+  "share_relrmse_std": [
+   0.172,
+   0.162,
+   0.214,
+   0.156
+  ],
+  "share_relrmse_rel": [
+   0.07,
+   0.067,
+   0.158,
+   0.111
+  ],
+  "gain_ratio_log_err_sd": [
+   0.0,
+   0.0621,
+   0.0521
+  ],
+  "gain_ratio_log_err_mean": [
+   0.0,
+   -0.0017,
+   -0.0004
+  ],
+  "coverage_std_e": 0.435,
+  "coverage_rel_e_conditional": 0.395,
+  "anchor_informed_cov": {
+   "0": 0.395,
+   "0.05": 0.56,
+   "0.1": 0.75,
+   "0.15": 0.863,
+   "0.2": 0.907,
+   "0.25": 0.938
+  }
+ },
+ "nfonly_0123__gain0.15": {
+  "n": 100,
+  "conv_std": 100,
+  "conv_rel": 100,
+  "iters": 4.57,
+  "e_rmse_std": [
+   0.172,
+   0.175,
+   0.175,
+   0.165
+  ],
+  "e_rmse_rel": [
+   0.147,
+   0.165,
+   0.164,
+   0.162
+  ],
+  "e_rel_machine_specific_rmse": [
+   0.034,
+   0.035,
+   0.03,
+   0.029
+  ],
+  "e_std_machine_specific_rmse": [
+   0.16,
+   0.156,
+   0.155,
+   0.15
+  ],
+  "e_worst_diff_rel_minus_std": [
+   -0.01,
+   0.011
+  ],
+  "i_rmse_std": [
+   0.131,
+   0.144,
+   0.138,
+   0.134
+  ],
+  "i_rmse_rel": [
+   0.147,
+   0.168,
+   0.16,
+   0.163
+  ],
+  "i_rel_machine_specific_rmse": [
+   0.032,
+   0.038,
+   0.031,
+   0.026
+  ],
+  "i_std_machine_specific_rmse": [
+   0.114,
+   0.118,
+   0.112,
+   0.111
+  ],
+  "i_worst_diff_rel_minus_std": [
+   0.024,
+   0.013
+  ],
+  "share_rmse_std": [
+   0.0334,
+   0.0382,
+   0.0293,
+   0.0363
+  ],
+  "share_rmse_rel": [
+   0.0093,
+   0.0092,
+   0.0061,
+   0.0068
+  ],
+  "share_relrmse_std": [
+   0.143,
+   0.13,
+   0.148,
+   0.132
+  ],
+  "share_relrmse_rel": [
+   0.04,
+   0.031,
+   0.031,
+   0.025
+  ],
+  "gain_ratio_log_err_sd": [
+   0.0,
+   0.0589,
+   0.0517,
+   0.0503
+  ],
+  "gain_ratio_log_err_mean": [
+   0.0,
+   -0.0015,
+   0.0151,
+   0.0045
+  ],
+  "coverage_std_e": 0.0825,
+  "coverage_rel_e_conditional": 0.0975,
+  "anchor_informed_cov": {
+   "0": 0.098,
+   "0.05": 0.447,
+   "0.1": 0.768,
+   "0.15": 0.927,
+   "0.2": 0.983,
+   "0.25": 0.985
+  }
+ }
+}

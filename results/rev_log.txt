@@ -1,0 +1,36 @@
+[rev_partial] 0 cells cached, 3200 tasks to run
+  [rev_partial] cell ffnf_none__gain0.15 done (50 s); n_converged = 96/100
+  [rev_partial] cell ffnf_0__gain0.15 done (105 s); n_converged = 100/100
+  [rev_partial] cell ffnf_1__gain0.15 done (161 s); n_converged = 100/100
+  [rev_partial] cell ffnf_2__gain0.15 done (210 s); n_converged = 100/100
+  [rev_partial] cell ffnf_3__gain0.15 done (270 s); n_converged = 100/100
+  [rev_partial] cell ffnf_01__gain0.15 done (348 s); n_converged = 100/100
+  [rev_partial] cell ffnf_02__gain0.15 done (417 s); n_converged = 100/100
+  [rev_partial] cell ffnf_03__gain0.15 done (491 s); n_converged = 100/100
+  [rev_partial] cell ffnf_12__gain0.15 done (556 s); n_converged = 100/100
+  [rev_partial] cell ffnf_13__gain0.15 done (629 s); n_converged = 100/100
+  [rev_partial] cell ffnf_23__gain0.15 done (703 s); n_converged = 100/100
+  [rev_partial] cell ffnf_012__gain0.15 done (798 s); n_converged = 100/100
+  [rev_partial] cell ffnf_013__gain0.15 done (892 s); n_converged = 100/100
+  [rev_partial] cell ffnf_023__gain0.15 done (984 s); n_converged = 100/100
+  [rev_partial] cell ffnf_123__gain0.15 done (1078 s); n_converged = 100/100
+  [rev_partial] cell ffnf_0123__gain0.15 done (1199 s); n_converged = 100/100
+  [rev_partial] cell ffnf_none__gain0 done (1235 s); n_converged = 96/100
+  [rev_partial] cell ffnf_0__gain0 done (1282 s); n_converged = 100/100
+  [rev_partial] cell ffnf_1__gain0 done (1330 s); n_converged = 100/100
+  [rev_partial] cell ffnf_2__gain0 done (1368 s); n_converged = 100/100
+  [rev_partial] cell ffnf_3__gain0 done (1414 s); n_converged = 100/100
+  [rev_partial] cell ffnf_01__gain0 done (1478 s); n_converged = 100/100
+  [rev_partial] cell ffnf_02__gain0 done (1539 s); n_converged = 100/100
+  [rev_partial] cell ffnf_03__gain0 done (1603 s); n_converged = 100/100
+  [rev_partial] cell ffnf_12__gain0 done (1667 s); n_converged = 100/100
+  [rev_partial] cell ffnf_13__gain0 done (1731 s); n_converged = 100/100
+  [rev_partial] cell ffnf_23__gain0 done (1794 s); n_converged = 100/100
+  [rev_partial] cell ffnf_012__gain0 done (1880 s); n_converged = 100/100
+  [rev_partial] cell ffnf_013__gain0 done (1967 s); n_converged = 100/100
+  [rev_partial] cell ffnf_023__gain0 done (2051 s); n_converged = 100/100
+  [rev_partial] cell ffnf_123__gain0 done (2135 s); n_converged = 100/100
+  [rev_partial] cell ffnf_0123__gain0 done (2244 s); n_converged = 100/100
+== rev_partial finished in 2244 s
+total 2245 s
+EXIT 0
